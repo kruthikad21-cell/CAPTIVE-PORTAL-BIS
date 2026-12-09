@@ -20,9 +20,9 @@ IMPORTANT:
 
     - Change ADMIN_PASSWORD before uploading.
 
-  - LittleFS capacity depends on your flash size/partition.
+    - LittleFS capacity depends on your flash size/partition.
 
-  - This is an HTTP demo for a consent-based local Wi-Fi portal.
+    - This is an HTTP demo for a consent-based local Wi-Fi portal.
 
 **How to Use the Code**
 
@@ -59,9 +59,15 @@ IMPORTANT:
 To check up the exact limit for video and image 
 
 -Open Serial Monitor
+
 -Select baud rate 115200
+
 -Press the ESP32 EN/RESET button
+
 -Watch the startup output
-  which goes
+
+which goes
+
 ---LittleFS.totalBytes() – total storage.
+
 ---LittleFS.usedBytes() – used storage.
