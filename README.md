@@ -3,19 +3,24 @@ ESP32-powered Wi-Fi captive portal with a local web server and media upload dash
 
 
 
-#specifications:
+**specifications**:
   
- Board: ESP32 DevKit V1
- Storage: LittleFS
- Public portal: http://192.168.4.1/
- Admin panel:http://192.168.4.1/admin
- IMPORTANT:
+ 
+Board: ESP32 DevKit V1
+ 
+Storage: LittleFS
+ 
+Public portal: http://192.168.4.1/
+ 
+Admin panel:http://192.168.4.1/admin
+ 
+IMPORTANT:
     - Use an ESP32 board, NOT ArduinoUNO.
     - Change ADMIN_PASSWORD before uploading.
   - LittleFS capacity depends on your flash size/partition.
   - This is an HTTP demo for a consent-based local Wi-Fi portal.
 
-How to Use the Code
+**How to Use the Code**
 
 1. Download the ".ino" source file from this repository.
 2. Open it in Arduino IDE or ArduinoDroid.
@@ -27,7 +32,7 @@ How to Use the Code
 8. Visit "192.168.4.1/admin" to access the upload dashboard.
 
 
-#Safety
+#**Safety**
 
 - Change default credentials before use.
 - Use only with authorized users.
@@ -35,7 +40,7 @@ How to Use the Code
 - HTTP does not encrypt login credentials.
 - Use uploaded media only with permission.
 
-libraries 
+**libraries**
 
 •WiFi.h – Creates and manages the ESP32 •Wi-Fi access point.
 •WebServer.h – Hosts the local web server and handles HTTP requests.
