@@ -44,7 +44,7 @@ IMPORTANT:
    - HTTP does not encrypt login credentials.
    - Use uploaded media only with permission.
 
-**libraries**
+**libraries**:
 
 •WiFi.h – Creates and manages the ESP32
 
@@ -56,7 +56,7 @@ IMPORTANT:
 
 •LittleFS.h – Stores uploaded images and videos in ESP32 flash memory.
 
-To check up the exact limit for video and image 
+**To check up the exact limit for the video and image**
 
 1.Open Serial Monitor
 
