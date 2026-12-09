@@ -38,11 +38,11 @@ IMPORTANT:
 
 **Safety**
 
-- Change default credentials before use.
-- Use only with authorized users.
-- Do not publish passwords or private information.
-- HTTP does not encrypt login credentials.
-- Use uploaded media only with permission.
+   - Change default credentials before use.
+   - Use only with authorized users.
+   - Do not publish passwords or private information.
+   - HTTP does not encrypt login credentials.
+   - Use uploaded media only with permission.
 
 **libraries**
 
