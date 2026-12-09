@@ -36,7 +36,7 @@ IMPORTANT:
 8. Visit "192.168.4.1/admin" to access the upload dashboard.
 
 
-**Safety**
+**Safety**:
 
    - Change default credentials before use.
    - Use only with authorized users.
@@ -58,13 +58,13 @@ IMPORTANT:
 
 To check up the exact limit for video and image 
 
--Open Serial Monitor
+1.Open Serial Monitor
 
--Select baud rate 115200
+2.Select baud rate 115200
 
--Press the ESP32 EN/RESET button
+3.Press the ESP32 EN/RESET button
 
--Watch the startup output
+4.Watch the startup output
 
 which goes
 
