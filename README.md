@@ -46,7 +46,12 @@ IMPORTANT:
 
 **libraries**
 
-•WiFi.h – Creates and manages the ESP32 •Wi-Fi access point.
+•WiFi.h – Creates and manages the ESP32
+
+•Wi-Fi access point.
+
 •WebServer.h – Hosts the local web server and handles HTTP requests.
+
 •DNSServer.h – Redirects DNS requests to the captive portal.
+
 •LittleFS.h – Stores uploaded images and videos in ESP32 flash memory.
