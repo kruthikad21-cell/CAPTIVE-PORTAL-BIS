@@ -55,3 +55,13 @@ IMPORTANT:
 •DNSServer.h – Redirects DNS requests to the captive portal.
 
 •LittleFS.h – Stores uploaded images and videos in ESP32 flash memory.
+
+To check up the exact limit for video and image 
+
+-Open Serial Monitor
+-Select baud rate 115200
+-Press the ESP32 EN/RESET button
+-Watch the startup output
+  which goes
+---LittleFS.totalBytes() – total storage.
+---LittleFS.usedBytes() – used storage.
