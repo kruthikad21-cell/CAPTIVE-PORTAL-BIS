@@ -1,16 +1,3 @@
-/*
-  ESP32 Rickroll Portal v2.0
-  Board: ESP32 DevKit V1
-  Storage: LittleFS
-  Public portal: http://192.168.4.1/
-  Admin panel:    
-http://192.168.4.1/admin
-  IMPORTANT:
-  - Use an ESP32 board, NOT Arduino UNO.
-  - Change ADMIN_PASSWORD before uploading.
-  - LittleFS capacity depends on your flash size/partition.
-  - This is an HTTP demo for a consent-based local Wi-Fi portal.
-*/
 
 #include <WiFi.h>
 #include <WebServer.h>
@@ -19,10 +6,10 @@ http://192.168.4.1/admin
 
 // ---------- Wi-Fi and admin credentials ----------
 const char* WIFI_SSID     = "FREE_WIFI";
-const char* WIFI_PASSWORD = "rickroll1123";
+const char* WIFI_PASSWORD = "WIFI_PASSWORD";
 
-const char* ADMIN_USER     = "uh";
-const char* ADMIN_PASSWORD = "hu"; // CHANGE THIS!
+const char* ADMIN_USER     = "ADMIN_NAME";
+const char* ADMIN_PASSWORD = "ADMIN_PASSWORD";
 
 // ---------- Server objects ----------
 DNSServer dnsServer;
@@ -159,7 +146,7 @@ footer{text-align:center;color:#777;border-top:1px solid #292929;padding:22px;fo
   <div class="login">🔒 &nbsp; Logged In</div>
 </header>
 <main>
-  <h1>RICKROLL PORTAL</h1>
+  <h1>VIDEO AND IMAGE UPLOAD PORTAL</h1>
   <p class="lead">Media Management Dashboard</p>
 
   <section class="card">
@@ -193,7 +180,7 @@ footer{text-align:center;color:#777;border-top:1px solid #292929;padding:22px;fo
     <a class="link" href="/" target="_blank">Open public portal ↗</a>
   </p>
 </main>
-<footer>ESP32 Rickroll Portal v2.0</footer>
+<footer>BIS</footer>
 
 <script>
 const statusBox=document.getElementById('status');
@@ -467,8 +454,8 @@ void setup() {
   server.on("/image.jpg", HTTP_GET, []() {
     sendStoredFile("/image.jpg", "image/jpeg");
   });
-  server.on("/rickroll.mp4", HTTP_GET, []() {
-    sendStoredFile("/rickroll.mp4", "video/mp4");
+  server.on("/VIDEO.mp4", HTTP_GET, []() {
+    sendStoredFile("/VIDEO.mp4", "video/mp4");
   });
 
   server.on("/upload/image", HTTP_POST,
@@ -478,7 +465,7 @@ void setup() {
 
   server.on("/upload/video", HTTP_POST,
     finishVideoUpload,
-    []() { beginUpload("/rickroll.mp4", "/video.tmp", "video", MAX_VIDEO_BYTES); }
+    []() { beginUpload("/VIDEO.mp4", "/video.tmp", "video", MAX_VIDEO_BYTES); }
   );
 
   // Common captive-network checks. They show the portal page rather than
